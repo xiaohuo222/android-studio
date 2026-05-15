@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">MyApplication</string>
+    <!-- 添加删除按钮的描述 -->
+    <string name="delete">删除</string>
+
+    <!-- 标题 -->
+    <string name="total_amount_title">本月总消费</string>
+    <string name="record_title">最近消费记录</string>
+
+    <!-- 按钮文字 -->
+    <string name="btn_add_expense">添加消费记录</string>
+    <string name="btn_test">测试添加数据</string>
+
+    <!-- 金额显示 -->
+    <string name="total_amount">¥ 0.00</string>
+
+    <!-- 空状态提示 -->
+    <string name="empty_hint">暂无消费记录\n点击上方按钮添加第一条记录</string>
+
+    <!-- 辅助功能描述 -->
+    <string name="add_expense_desc">添加新的消费记录</string>
+    <string name="test_button_desc">测试添加示例数据</string>
+</resources>

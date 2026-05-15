@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- 完全开放的网络安全配置 -->
+    <base-config cleartextTrafficPermitted="true" trustUserCertificates="true">
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="user" />
+        </trust-anchors>
+    </base-config>
+    
+    <!-- 允许所有域名 -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">.com</domain>
+        <domain includeSubdomains="true">.net</domain>
+        <domain includeSubdomains="true">.org</domain>
+    </domain-config>
+</network-security-config>

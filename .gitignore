@@ -1,0 +1,23 @@
+# 编译产物
+build/
+app/build/
+.cxx/
+.externalNativeBuild/
+captures/
+
+# Gradle 缓存
+.gradle/
+
+# Android Studio 配置
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# 本地配置
+local.properties
+
+# 系统/日志文件
+.DS_Store
+Thumbs.db
+*.log
